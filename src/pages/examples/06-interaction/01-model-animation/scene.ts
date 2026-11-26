@@ -302,11 +302,9 @@ const createBasicsScene = (host: HTMLDivElement) => {
       gardenMixers.push(m)
     }
 
-    const modelBase = `${import.meta.env.BASE_URL}models/`
     Promise.all([
-      loader.loadAsync(modelBase + 'flower.glb'),
-      // cache-bust after texture bake export
-      loader.loadAsync(modelBase + 'butterfly.glb?v=bake1'),
+      loader.loadAsync(FILE_HOST + 'models/flower.glb'),
+      loader.loadAsync(FILE_HOST + 'models/butterfly.glb?v=bake2'),
     ]).then(([flowerGltf, butterflyGltf]) => {
       if (disposed) return
 
@@ -577,31 +575,6 @@ const createBasicsScene = (host: HTMLDivElement) => {
       return
     }
     // // 关键：body 对齐当前模型，再交给重力
-    // playerBody.position.set(end.x, end.y + PLAYER_R + 0.2, end.z)
-    // playerBody.velocity.set(0, -3, 0) 
-    // // 开同步：之后 animate 里用 body 写 model
-    // // syncPhysics = true
-    // // 短促下砸（可选）
-    // playerBody.velocity.y = -2
-    // // 落地停稳（碰地或高度判定）
-    
-    // let bounces = 0
-    // playerBody.addEventListener('collide', () => { bounces++ })
-    // const check = () => {
-    //   model.position.set(
-    //     playerBody.position.x,
-    //     playerBody.position.y - PLAYER_R,
-    //     playerBody.position.z,
-    //   )
-
-    //   // check 里：
-    //   if (bounces >= 2 && Math.abs(playerBody.velocity.y) < 0.4) {
-    //     playerBody.velocity.set(0, 0, 0)
-    //     playerBody.position.y = PLAYER_R
-    //     model.position.set(end.x, 0, end.z) // 点花则用 end.y
-    //     executeCrossFade(walkAction, idleAction, 0.3)
-    //     state = 'Play'
-    //     return
     const landBodyY = end.y + PLAYER_R
     let bounces = 0
     const onCollide = () => {
@@ -645,14 +618,6 @@ const createBasicsScene = (host: HTMLDivElement) => {
         finishLand()
         return
       }
-      // if (playerBody.position.y <= PLAYER_R + 0.08 && playerBody.velocity.y <= 0.05) {
-      //   playerBody.velocity.set(0, 0, 0)
-      //   playerBody.position.y = PLAYER_R
-      //   model.position.set(end.x, 0, end.z) // 点花则用 end.y
-      //   executeCrossFade(walkAction, idleAction, 0.3)
-      //   state = 'Play'
-      //   return
-      // }
       requestAnimationFrame(check)
     }
     requestAnimationFrame(check)

@@ -367,6 +367,7 @@ export const majors: MajorCategory[] = [
                 title: '9.9.1、雨夜小城',
                 desc: '巷子在下雨 · 雨丝撞瓦、湿路倒影与水面涟漪',
                 path: '/examples/three/09-rainy-night',
+                thumb: `${import.meta.env.BASE_URL}thumbs/09-rainy-night.jpg`,
               },
             ],
           },

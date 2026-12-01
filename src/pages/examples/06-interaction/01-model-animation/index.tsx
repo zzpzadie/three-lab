@@ -1,5 +1,3 @@
-// 项目专为入门设计，涵盖视图场景、界面操作、影像地形等核心概念。
-// 练习重点：从零搭建第一个地球，并逐个拆解示例中的初始化参数。
 import { useEffect, useRef, useState } from 'react'
 import { createBasicsScene } from './scene'
 import '@/styles/layout.css'

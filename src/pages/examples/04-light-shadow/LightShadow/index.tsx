@@ -7,7 +7,7 @@
 // 能解释阴影贴图原理和性能代价。
 
 // 能用 HDRI 做环境光照。
-// 面试题：阴影如何生成？PBR 与 Lambert/Phong 区别？
+// 题：阴影如何生成？PBR 与 Lambert/Phong 区别？
 import { useEffect, useRef, useState } from 'react'
 import { createLightShadowScene } from './lightShadow '
 import '@/styles/layout.css'

@@ -249,7 +249,46 @@ export const majors: MajorCategory[] = [
         ],
       },
       // 7、性能
+      {
+        id: '7',
+        title: '7、性能',
+        children: [
+          {
+            id: '7.1',
+            title: '7.1、性能',
+            examples: [
+              {
+                id: '07-performance',
+                title: '7.1.1、性能',
+                desc: '性能优化、Draw Calls、InstancedMesh、合并几何、LOD',
+                path: '/examples/three/07-performance',
+                thumb: `${import.meta.env.BASE_URL}thumbs/07-performance.jpg`,
+              },
+            ],
+          },
+        ],
+      },
       // 8、Shader
+      {
+        id: '8',
+        title: '8、Shader',
+        children: [
+          {
+            id: '8.1',
+            title: '8.1、Shader',
+            examples: [
+              {
+                id: '08-shader',
+                title: '8.1.1、Shader',
+                desc: '自定义水面、溶解、描边高亮、Bloom 后处理',
+                path: '/examples/three/08-shader',
+                thumb: `${import.meta.env.BASE_URL}thumbs/08-shader.jpg`,
+              },
+            ],
+          },
+        ],
+      },
+      // 9、应用场景
       {
         id: '9',
         title: '9、应用场景',
@@ -368,6 +407,26 @@ export const majors: MajorCategory[] = [
                 desc: '巷子在下雨 · 雨丝撞瓦、湿路倒影与水面涟漪',
                 path: '/examples/three/09-rainy-night',
                 thumb: `${import.meta.env.BASE_URL}thumbs/09-rainy-night.jpg`,
+              },
+            ],
+          },
+        ],
+      },
+      // 10、Play
+      {
+        id: '10',
+        title: '10、Play',
+        children: [
+          {
+            id: '10.1',
+            title: '10.1、img2threejs',
+            examples: [
+              {
+                id: '10-play',
+                title: '10.1.1、Brizer',
+                desc: 'img2threejs character：参考图重建程序化机器人',
+                path: '/examples/three/10-play',
+                thumb: `${import.meta.env.BASE_URL}thumbs/10-play.jpg`,
               },
             ],
           },

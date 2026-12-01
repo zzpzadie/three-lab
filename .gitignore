@@ -3,3 +3,7 @@ chat
 dist
 *.local
 .DS_Store
+.cursor/skills/
+
+# img2threejs reconstruction checklist and evidence
+.img2threejs/

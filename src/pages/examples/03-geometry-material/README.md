@@ -1,4 +1,4 @@
-# 目标/实现/踩坑/面试题
+# 目标/实现/踩坑/题
 ## 目标
 不只会用现成几何体，而是能造几何、贴对图、打对光——后面做自定义模型、地形、粒子、PBR 展示、面试讲 BufferGeometry/PBR 时都用得上
 
@@ -99,7 +99,7 @@ metalness、roughness、map、normalMap、aoMap、metalnessMap、roughnessMap、
 map = 按 UV 贴在面上的颜色；
 envMap = 材质用来「映环境」的贴图，不是背景本身；
 背景用 scene.background，全场景 PBR 环境用 scene.environment。名字都叫「环境」，职责不一样。
-## 面试题
+## 题
 ### BufferGeometry 为什么比旧 Geometry 快？
 因为数据在 TypedArray，适合整块上传 GPU，无旧 Geometry 那种对象数组开销
 

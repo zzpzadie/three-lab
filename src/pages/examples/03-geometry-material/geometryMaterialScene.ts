@@ -246,7 +246,7 @@ depthTest: false,
           vec4 diffuseColor = vec4( vColor, 1.0 - smoothstep(0.5, 0.1, d) );`
         )
     }
-    let p = new THREE.Points(g, m);
+    let p = new THREE.Points(g, m);//	粒子星系
     p.rotation.order = "ZYX";
     p.rotation.z = 0.2;
     scene.add(p);

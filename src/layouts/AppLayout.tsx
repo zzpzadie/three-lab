@@ -7,12 +7,15 @@ const { Header, Sider, Content } = Layout
 
 export default function AppLayout() {
   return (
-    <Layout style={{ minHeight: '100vh' }}>
+    <Layout style={{ minHeight: '100vh', overflow: 'hidden'  }}>
       <Header style={{ padding: 0, height: 56, lineHeight: '56px' }}>
         <AppHeader />
       </Header>
-      <Layout>
-        <Sider width={240} theme="dark">
+      <Layout style={{ height: 'calc(100vh - 56px)', overflow: 'hidden' }}>
+        <Sider 
+        width={240} 
+        theme="dark" 
+        className="sider-scroll">
           <SideMenu />
         </Sider>
         <Content style={{ background: '#f5f5f5', padding: 24, overflow: 'auto' }}>

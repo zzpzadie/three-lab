@@ -360,7 +360,7 @@ const createBasicsScene = (host: HTMLDivElement) => {
         material.uniforms.uTime.value = timer.getElapsed()
         updateMaterial()   // ← 每帧调用
       
-        const spt = timer.getDelta() * 1000;//毫秒,速度跟帧率绑定
+        // const spt = timer.getDelta() * 1000;//毫秒,速度跟帧率绑定
         material.uniforms.uTime.value = timer.getElapsed()
         // renderer.render(scene, camera); //执行渲染操作
         composer.render();

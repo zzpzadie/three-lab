@@ -35,7 +35,7 @@ export default function SideMenu() {
   // 路由变化时展开对应分组（返回 /three/2.1 时打开「2」）
   useEffect(() => {
     if (!parentKey) return
-    setOpenKeys((keys) => (keys.includes(parentKey) ? keys : [...keys, parentKey]))
+    setOpenKeys([parentKey])
   }, [parentKey])
   return (
     <Menu
@@ -44,7 +44,10 @@ export default function SideMenu() {
     
       selectedKeys={subId ? [subId] : []}
       openKeys={openKeys}
-      onOpenChange={setOpenKeys}
+      onOpenChange={(keys) => {
+        // keys 是当前所有展开项；取最后点开的那个
+        setOpenKeys(keys.length ? [keys[keys.length - 1]] : [])
+      }}
       items={items}
       onClick={({ key }) => {
         if (key.includes('.')) navigate(`/${majorId}/${key}`)
